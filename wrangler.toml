@@ -1,0 +1,8 @@
+name = "franciscaallen-portfolio"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+routes = [
+  { pattern = "franciscaallen.app", custom_domain = true },
+  { pattern = "www.franciscaallen.app", custom_domain = true }
+]
